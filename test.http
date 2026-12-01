@@ -25,5 +25,5 @@ Content-Type: application/json
 
 {
   "correo": "juan41@ejemplo.com",
-  "password": "ClaveIncorrecta"
+  "password": "Clave"
 }
