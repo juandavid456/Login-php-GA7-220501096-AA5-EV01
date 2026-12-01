@@ -1,0 +1,29 @@
+POST http://localhost/api-auth/registro.php
+Content-Type: application/json
+
+{
+  "nombre": "Juan David",
+  "correo": "juan41@ejemplo.com",
+  "password": "ClaveSegura123",
+  "telefono": "30012114567"
+}
+
+###
+
+POST http://localhost/api-auth/login.php
+Content-Type: application/json
+
+{
+  "correo": "juan41@ejemplo.com",
+  "password": "ClaveSegura123"
+}
+
+###
+
+POST http://localhost/api-auth/login.php
+Content-Type: application/json
+
+{
+  "correo": "juan41@ejemplo.com",
+  "password": "ClaveIncorrecta"
+}
