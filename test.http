@@ -25,5 +25,37 @@ Content-Type: application/json
 
 {
   "correo": "juan41@ejemplo.com",
-  "password": "Clave"
+  "password": "ClaveIncorrecta"
 }
+
+### CRUD 
+
+### Listar todos los usuarios (GET)
+GET http://localhost/api-auth/usuarios.php
+
+### Obtener un usuario por ID (GET)
+GET http://localhost/api-auth/usuarios.php?id=1
+
+### Crear un usuario (POST)
+POST http://localhost/api-auth/usuarios.php
+Content-Type: application/json
+
+{
+  "nombre": "Laura Gómez",
+  "correo": "laura@ejemplo.com",
+  "password": "ClaveSegura123",
+  "telefono": "3105551234"
+}
+
+### Actualizar un usuario (PUT)
+PUT http://localhost/api-auth/usuarios.php?id=1
+Content-Type: application/json
+
+{
+  "nombre": "Juan David Actualizado",
+  "correo": "juan1234@gmail.com",
+  "telefono": "3009998877"
+}
+
+### Eliminar un usuario (DELETE)
+DELETE http://localhost/api-auth/usuarios.php?id=9
